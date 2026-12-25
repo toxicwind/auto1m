@@ -98,7 +98,7 @@ The architecture is model-agnostic: proof runs name the actual serving worker in
 
 `test_auto1m.py` runs the composite (forced) over a real ~740k-token corpus:
 
-- `docs/fleet-knowledgebase.md` — Q1 (yote hardware) + Q2 (1m-prober results)
+- `control-plane/product/fleet/knowledgebase.md` — Q1 (yote hardware) + Q2 (1m-prober results)
 - `corpus/completions-internal.md` — Q3 (completions model + context window); fetched from canonical toxicwind/hatch-docs `runtime/completions-internal.md` (see `corpus/SOURCE.md`)
 - `docs/` + `projects/tau/docs/` — real doc trees as corpus weight
 

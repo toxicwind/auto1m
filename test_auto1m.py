@@ -5,7 +5,7 @@ Three cross-document questions. Every EXPECT needle was grep-verified in the
 actual corpus files (2026-09-21) — no aspirational needles:
 
   Q1: ROUTER.md -> yote hardware ("16 cores", "62 GB", "RTX 3090")
-  Q2: docs/fleet-knowledgebase.md 1m-prober row -> "nemotron-3-super-120b-a12b",
+  Q2: control-plane/product/fleet/knowledgebase.md 1m-prober row -> "nemotron-3-super-120b-a12b",
       "49c17bb9fd", "41.4s"
   Q3: corpus/completions-internal.md (fetched 2026-09-21 from the canonical
       toxicwind/hatch-docs repo, runtime/completions-internal.md) ->
@@ -52,12 +52,12 @@ QUESTIONS = [
 
 # Hard requirements on corpus files (fail fast if the corpus isn't real)
 NEEDLE_FILES = {
-    "16 cores": "/home/toxic/pens/Pens/docs/fleet-knowledgebase.md",
-    "62 GB": "/home/toxic/pens/Pens/docs/fleet-knowledgebase.md",
-    "RTX 3090": "/home/toxic/pens/Pens/docs/fleet-knowledgebase.md",
-    "nemotron-3-super-120b-a12b": "/home/toxic/pens/Pens/docs/fleet-knowledgebase.md",
-    "49c17bb9fd": "/home/toxic/pens/Pens/docs/fleet-knowledgebase.md",
-    "41.4s": "/home/toxic/pens/Pens/docs/fleet-knowledgebase.md",
+    "16 cores": "/home/toxic/pens/Pens/control-plane/product/fleet/knowledgebase.md",
+    "62 GB": "/home/toxic/pens/Pens/control-plane/product/fleet/knowledgebase.md",
+    "RTX 3090": "/home/toxic/pens/Pens/control-plane/product/fleet/knowledgebase.md",
+    "nemotron-3-super-120b-a12b": "/home/toxic/pens/Pens/control-plane/product/fleet/knowledgebase.md",
+    "49c17bb9fd": "/home/toxic/pens/Pens/control-plane/product/fleet/knowledgebase.md",
+    "41.4s": "/home/toxic/pens/Pens/control-plane/product/fleet/knowledgebase.md",
     "Muse Spark": os.path.join(HERE, "corpus", "completions-internal.md"),
     "200,000 tokens": os.path.join(HERE, "corpus", "completions-internal.md"),
 }
